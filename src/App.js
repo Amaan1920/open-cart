@@ -83,6 +83,12 @@ const GlobalStyles = () => (
       gap: 1.5rem;
       list-style: none;
     }
+    
+    .nav-right-group {
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+    }
 
     .nav-link {
       text-decoration: none;
@@ -91,6 +97,8 @@ const GlobalStyles = () => (
       transition: color 0.3s ease;
       position: relative;
       padding-bottom: 4px;
+      display: flex;
+      align-items: center;
     }
 
     .nav-link:hover {
@@ -110,6 +118,27 @@ const GlobalStyles = () => (
       width: 100%;
       height: 2px;
       background-color: var(--primary-color);
+    }
+    
+    .cart-icon {
+        position: relative;
+    }
+    
+    .cart-badge {
+        position: absolute;
+        top: -8px;
+        right: -12px;
+        background-color: var(--primary-color);
+        color: var(--white);
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 12px;
+        font-weight: bold;
+        border: 2px solid var(--white);
     }
     
     .main-content {
@@ -463,7 +492,7 @@ const products = [
     price: 3499,
     category: "Clothes",
     image:
-      "https://images.unsplash.com/photo-1602293589914-9FF09f4da1c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+      "https://plus.unsplash.com/premium_photo-1690820317364-3e22c2f68eb4?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
   },
   {
     id: 3,
@@ -471,7 +500,7 @@ const products = [
     price: 4999,
     category: "Clothes",
     image:
-      "https://images.unsplash.com/photo-1591047139829-d919b49ea84e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?q=80&w=436&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
   },
   {
     id: 4,
@@ -479,7 +508,7 @@ const products = [
     price: 8990,
     category: "Clothes",
     image:
-      "https://images.unsplash.com/photo-1600275812953-24c521d81a9a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1620247405612-18f042ea68cf?q=80&w=388&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
   },
   // Electronics
   {
@@ -496,7 +525,7 @@ const products = [
     price: 12500,
     category: "Electronics",
     image:
-      "https://images.unsplash.com/photo-1546868871-7041f2aa55e12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1669480380743-f76990b9bc44?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
   },
   {
     id: 7,
@@ -504,7 +533,7 @@ const products = [
     price: 2800,
     category: "Electronics",
     image:
-      "https://images.unsplash.com/photo-1588822026414-34862536b6de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1706275399492-75766c95611a?q=80&w=580&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
   },
   {
     id: 8,
@@ -512,7 +541,7 @@ const products = [
     price: 14999,
     category: "Electronics",
     image:
-      "https://images.unsplash.com/photo-1516560244733-6f8a9e6b36e9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1641671668696-f5061907290f?q=80&w=866&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
   },
   // Furniture
   {
@@ -521,7 +550,7 @@ const products = [
     price: 45000,
     category: "Furniture",
     image:
-      "https://images.unsplash.com/photo-1540574163024-588462b380c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1698936061086-2bf99c7b9fc5?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
   },
   {
     id: 10,
@@ -529,7 +558,7 @@ const products = [
     price: 28000,
     category: "Furniture",
     image:
-      "https://images.unsplash.com/photo-1604074131665-4a84f39f3c1a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1740402065437-4edddd2932bc?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
   },
   {
     id: 11,
@@ -545,7 +574,7 @@ const products = [
     price: 9500,
     category: "Furniture",
     image:
-      "https://images.unsplash.com/photo-1594212699903-ec8a64e188de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1720007292383-c8516d467bd0?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
   },
   // Accessories
   {
@@ -587,7 +616,7 @@ const products = [
     price: 2400,
     category: "Beauty",
     image:
-      "https://images.unsplash.com/photo-1620916566398-39f168a7676b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+      "https://plus.unsplash.com/premium_photo-1661696510702-ffc96ecf6b52?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
   },
   {
     id: 18,
@@ -603,7 +632,7 @@ const products = [
     price: 1800,
     category: "Beauty",
     image:
-      "https://images.unsplash.com/photo-1631729371254-42c24d1ff657?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1671777784658-9d1b66c34a07?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
   },
   {
     id: 20,
@@ -611,14 +640,14 @@ const products = [
     price: 750,
     category: "Beauty",
     image:
-      "https://images.unsplash.com/photo-1614741118884-659f8a3d5b0a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+      "https://plus.unsplash.com/premium_photo-1684471006752-51c016b7b51c?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
   },
 ];
 
 // --- Components ---
 
-const Navbar = ({ page, setPage }) => {
-  const links = ["Home", "Products", "About", "Contact", "Login"];
+const Navbar = ({ page, setPage, cartItemCount }) => {
+  const links = ["Home", "Products", "About", "Contact"];
   return (
     <header className="app-header">
       <div className="container">
@@ -626,19 +655,52 @@ const Navbar = ({ page, setPage }) => {
           <a href="#" onClick={() => setPage("Home")} className="logo">
             OpenCart
           </a>
-          <ul className="nav-links">
-            {links.map((link) => (
-              <li key={link}>
-                <a
-                  href="#"
-                  onClick={() => setPage(link)}
-                  className={`nav-link ${page === link ? "active" : ""}`}
-                >
-                  {link}
-                </a>
-              </li>
-            ))}
-          </ul>
+          <div className="nav-right-group">
+            <ul className="nav-links">
+              {links.map((link) => (
+                <li key={link}>
+                  <a
+                    href="#"
+                    onClick={() => setPage(link)}
+                    className={`nav-link ${page === link ? "active" : ""}`}
+                  >
+                    {link}
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <a
+              href="#"
+              onClick={() => setPage("Login")}
+              className={`nav-link ${page === "Login" ? "active" : ""}`}
+            >
+              Login
+            </a>
+            <a
+              href="#"
+              onClick={() => setPage("Cart")}
+              className="nav-link cart-icon"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+              </svg>
+              {cartItemCount > 0 && (
+                <span className="cart-badge">{cartItemCount}</span>
+              )}
+            </a>
+          </div>
         </nav>
       </div>
     </header>
@@ -947,6 +1009,10 @@ export default function App() {
   const [notification, setNotification] = useState("");
   const [showNotification, setShowNotification] = useState(false);
 
+  const cartItemCount = useMemo(() => {
+    return cart.reduce((count, item) => count + item.quantity, 0);
+  }, [cart]);
+
   const displayNotification = (message) => {
     setNotification(message);
     setShowNotification(true);
@@ -1004,7 +1070,7 @@ export default function App() {
   return (
     <div className="app-wrapper">
       <GlobalStyles />
-      <Navbar page={page} setPage={setPage} />
+      <Navbar page={page} setPage={setPage} cartItemCount={cartItemCount} />
       <main className="main-content">{renderPage()}</main>
       <Footer />
       <Notification message={notification} show={showNotification} />
